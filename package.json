@@ -1,0 +1,26 @@
+{
+  "name": "guoguo-vue",
+  "version": "1.0.0",
+  "description": "A Vue.js project",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "serve": "vite preview"
+  },
+  "keywords": [
+    "vue",
+    "vite",
+    "javascript"
+  ],
+  "author": "baqqioku",
+  "license": "MIT",
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.4.0",
+    "vite": "^4.4.9"
+  },
+  "dependencies": {
+    "vue": "^3.3.4"
+  }
+} 
